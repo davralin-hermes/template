@@ -1,6 +1,6 @@
 # New Repository Setup
 
-[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/davralin/template/badge)](https://scorecard.dev/viewer/?uri=github.com/davralin/template)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/davralin-hermes/template/badge)](https://scorecard.dev/viewer/?uri=github.com/davralin-hermes/template)
 
 This repository includes inherited operational standards and ADRs.
 
